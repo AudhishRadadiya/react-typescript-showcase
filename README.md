@@ -1,3 +1,6 @@
+# react-typescript-showcase
+Showcasing modern frontend development skills using React.js, TypeScript, Tanstack-Query and industry-standard best practices.
+
 # Product Management App
 
 A small interview project for managing products with React, TypeScript, MUI, Redux Toolkit, and TanStack Query.
